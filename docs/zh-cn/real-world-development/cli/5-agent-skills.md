@@ -12,7 +12,7 @@ lastUpdated: 2026-06-30
 ```yaml
 ---
 name: make-contribution
-description: All changes to code must follow the guidance documented in the repository. Before any issue is filed, branch is made, commits generated, or pull request (or PR) created, a search must be done to ensure the right steps are followed. Whenever asked to create an issue, commit messages, to push code, or create a PR, use this skill so everything is done correctly.
+description: 所有代码更改都必须遵循存储库中记录的指南。在创建议题、创建分支、生成提交或创建拉取请求 (PR) 之前，必须先搜索并确认应遵循的正确步骤。请求创建议题、编写提交消息、推送代码或创建 PR 时，都应使用此技能，以确保操作正确无误。
 ---
 ```
 
@@ -100,13 +100,23 @@ description: All changes to code must follow the guidance documented in the repo
 
 ## 总结和后续步骤
 
-在智能体技能的帮助下，已经创建了一个符合文档要求的新 PR。完成了以下事项：
+恭喜！你已经完成了以下事项：
 
-- 探索了一个现有的 pull request 创建技能。
-- 了解了 AI 智能体如何使用技能。
-- 在技能的帮助下，创建了一个符合准则的 PR。
+- 探索了用于运行单元测试、代码检查和类型检查的 `quality-checks` 技能。
+- 自定义了技能的结果报告格式。
+- 重新加载并运行了该技能。
 
-技能非常适合处理任务，但如果需要更强大的操作能力，就应该利用[自定义智能体][next-lesson]，下一节就会探索这一点。
+这项更改将随筛选功能一起纳入功能 PR。接下来，你将通过 [Playwright MCP 服务器][next-lesson]让 Copilot 直接与网站交互。
+
+## 更多技能示例
+
+以下社区示例供参考，不是额外的练习任务：
+
+- [Agent Skills 规范][skill-spec]
+- [贡献工作流：`make-repo-contribution`][contribution-example]
+- [需求文档：`prd`][prd-example]
+- [图表和捆绑导出脚本：`drawio`][drawio-example]
+- [浏览器测试：`webapp-testing`][browser-example]
 
 ## 资源
 
@@ -115,7 +125,13 @@ description: All changes to code must follow the guidance documented in the repo
 - [Agent Skills 存储库][agent-skills-repo]
 - [awesome-copilot 上的 Agent Skills][awesome-copilot-skills]
 
-[previous-lesson]: ../4-mcp/
-[next-lesson]: ../6-custom-agents/
+[previous-lesson]: ../4-custom-instructions/
+[next-lesson]: ../6-mcp-playwright/
+[next-lesson]: ../6-mcp-playwright/
 [about-agent-skills]: https://docs.github.com/copilot/concepts/agents/about-agent-skills
 [awesome-copilot-skills]: https://github.com/github/awesome-copilot/tree/main/skills
+[skill-spec]: https://agentskills.io/specification
+[contribution-example]: https://github.com/github/awesome-copilot/tree/main/skills/make-repo-contribution
+[prd-example]: https://github.com/github/awesome-copilot/tree/main/skills/prd
+[drawio-example]: https://github.com/github/awesome-copilot/tree/main/skills/drawio
+[browser-example]: https://github.com/github/awesome-copilot/tree/main/skills/webapp-testing
